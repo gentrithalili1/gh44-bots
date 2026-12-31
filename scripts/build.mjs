@@ -1,14 +1,15 @@
 #!/usr/bin/env node
-// Build every bot in src/bots.mjs as SVG and PNG, plus docs/overview.png and index.html.
+// Build every bot in src/bots.mjs as SVG and PNG, plus docs/overview.png, docs/banner.png and index.html.
 //
 // Run from anywhere:  node scripts/build.mjs
 // PNGs are rendered by Chrome. Set CHROME_PATH when it is not in the default macOS location.
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, mkdtempSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { SIZE, drawAstronaut, toSvg } from '../src/astronaut.mjs'
+import { BANNER, toBanner } from '../src/banner.mjs'
 import { BOTS } from '../src/bots.mjs'
 import { toPage } from '../src/page.mjs'
 
@@ -70,6 +71,12 @@ try {
   writeFileSync(svgPath, svg)
   renderPng({ svgPath, pngPath: join(ROOT, 'docs', 'overview.png'), width, height })
   console.log('docs/overview.png')
+
+  const bannerPath = join(temp, 'banner.svg')
+  const font = readFileSync(join(ROOT, 'fonts', 'Lilex.woff2'), 'base64')
+  writeFileSync(bannerPath, toBanner({ bot: BOTS[0], font }))
+  renderPng({ svgPath: bannerPath, pngPath: join(ROOT, 'docs', 'banner.png'), ...BANNER })
+  console.log('docs/banner.png')
 
   writeFileSync(join(ROOT, 'index.html'), toPage(BOTS))
   console.log('index.html')
