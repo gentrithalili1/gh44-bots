@@ -6,5 +6,5 @@ export const BOTS = [
   { name: 'software-engineer', job: 'Reviews and debugs code', color: 'sky', eyes: 'glasses', headgear: 'backwardsCap', object: 'laptop' },
   { name: 'designer', job: 'Designs the interface', color: 'rose', eyes: 'lookingUp', headgear: 'beret', object: 'pencil' },
   { name: 'qa-engineer', job: 'Tests the result', color: 'sage', eyes: 'wink', headgear: 'antennae', object: 'flask' },
-  { name: 'firefighter', job: 'Watches production alerts', color: 'red', eyes: 'alert', headgear: 'flame', object: 'extinguisher' },
+  { name: 'firefighter', job: 'Watches production alerts', color: 'orange', eyes: 'alert', headgear: 'flame', object: 'extinguisher' },
 ]
