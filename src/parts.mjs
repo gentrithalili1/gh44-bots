@@ -22,6 +22,12 @@ export const EYES = {
     rect({ x: 200, y: 186, w: 26, h: 60, r: 13, fill: SUIT }),
     line({ d: `M278 228L${RIGHT_EYE} 200L330 228`, color: SUIT, width: 18 }),
   ],
+  smile: () => [line({ d: 'M180 230Q208 178 236 230M276 230Q304 178 332 230', color: SUIT, width: 19 })],
+  glasses: () => [
+    line({ d: 'M236 212Q256 200 276 212M158 208L146 202M354 208L366 202', color: SUIT, width: 11 }),
+    ...[158, 276].map((x) => ({ ...rect({ x, y: 182, w: 78, h: 72, r: 26 }), stroke: SUIT, width: 11 })),
+    ...[188, 306].map((x) => rect({ x, y: 201, w: 18, h: 34, r: 9, fill: SUIT })),
+  ],
 }
 
 // `back` is drawn behind the helmet, `front` on top of it.
@@ -67,6 +73,35 @@ export const HEADGEAR = {
       path({ d: 'M126 144C134 82 190 58 256 58C322 58 378 82 386 144Z', fill: main }),
       rect({ x: 104, y: 130, w: 304, h: 30, r: 15, fill: main }),
       rect({ x: 238, y: 46, w: 36, h: 70, r: 14, fill: main }),
+    ],
+  }),
+  headset: ({ main }) => ({
+    back: [line({ d: 'M100 196C92 22 420 22 412 196', color: main, width: 24 })],
+    front: [
+      line({ d: 'M106 250Q112 320 184 321', color: main, width: 13 }),
+      rect({ x: 178, y: 307, w: 54, h: 28, r: 14, fill: main }),
+    ],
+  }),
+  // The brim points back, so the front shows the strap and the gap above it.
+  backwardsCap: ({ main, deep }) => ({
+    back: [],
+    front: [
+      rect({ x: 236, y: 28, w: 40, h: 24, r: 12, fill: main }),
+      path({ d: 'M112 140C112 72 176 38 256 38C336 38 400 72 400 140Z', fill: main }),
+      line({ d: 'M206 46Q166 74 160 122M306 46Q346 74 352 122', color: deep, width: 6 }),
+      path({ d: 'M206 128A50 46 0 0 1 306 128Z', fill: SUIT }),
+      line({ d: 'M206 128A50 46 0 0 1 306 128', color: deep, width: 7 }),
+      rect({ x: 104, y: 124, w: 304, h: 26, r: 13, fill: main }),
+    ],
+  }),
+  beret: ({ main }) => ({
+    back: [],
+    front: [
+      line({ d: 'M268 44L276 22', color: main, width: 16 }),
+      path({
+        d: 'M122 132C84 84 160 34 262 34C368 34 446 78 414 122C402 140 376 136 348 130C290 120 206 122 150 140C138 144 128 142 122 132Z',
+        fill: main,
+      }),
     ],
   }),
 }
@@ -148,6 +183,40 @@ export const OBJECTS = {
       rect({ x: 226, y: 348, w: 60, h: 18, r: 9, fill: main }),
       circle({ x: 246, y: 412, r: 6, fill: main }),
       circle({ x: 264, y: 398, r: 5, fill: main }),
+    ],
+  },
+  calendar: {
+    reach: 78,
+    handY: 424,
+    draw: ({ main, deep }) => [
+      rect({ x: 188, y: 356, w: 136, h: 110, r: 18, fill: main }),
+      rect({ x: 200, y: 390, w: 112, h: 64, r: 8, fill: SUIT }),
+      line({ d: 'M226 350V370M286 350V370', color: SUIT, width: 12 }),
+      ...[216, 246, 276].map((x) => rect({ x, y: 398, w: 20, h: 20, r: 5, fill: main })),
+      ...[216, 246].map((x) => rect({ x, y: 426, w: 20, h: 20, r: 5, fill: main })),
+      rect({ x: 276, y: 426, w: 20, h: 20, r: 5, fill: deep }),
+    ],
+  },
+  laptop: {
+    reach: 78,
+    handY: 446,
+    draw: ({ main, deep }) => [
+      rect({ x: 186, y: 350, w: 140, h: 100, r: 14, fill: main }),
+      rect({ x: 198, y: 362, w: 116, h: 76, r: 6, fill: deep }),
+      line({ d: 'M230 384L214 400L230 416M264 380L248 420M282 384L298 400L282 416', color: SUIT, width: 9 }),
+      rect({ x: 176, y: 452, w: 160, h: 24, r: 12, fill: main }),
+      line({ d: 'M206 451H306', color: deep, width: 7 }),
+    ],
+  },
+  pencil: {
+    reach: 52,
+    handY: 446,
+    draw: ({ main, deep }) => [
+      path({ d: 'M226 404L256 346L286 404Z', fill: SUIT }),
+      path({ d: 'M245 367L256 346L267 367Z', fill: deep }),
+      path({ d: 'M226 402L241 392L256 402L271 392L286 402V478Q286 488 276 488H236Q226 488 226 478Z', fill: main }),
+      line({ d: 'M246 414V456M266 414V456', color: deep, width: 6 }),
+      rect({ x: 226, y: 466, w: 60, h: 10, fill: SUIT }),
     ],
   },
 }

@@ -35,9 +35,9 @@ Every bot has a dark background, bright gear, a white suit and a dark visor. The
 
 The object says what the bot does, so it is the first part to choose.
 
-- One familiar thing that stands for the job: a clipboard for leader, a flask for tester.
+- One familiar thing that stands for the job: a calendar for the assistant, a flask for the QA engineer.
 - Centered on x = 256, between y = 346 and y = 490, up to 160px wide.
-- Hands sit left and right of it at the same height and leave its key feature visible. When they cover it, move them: the magnifier is held by its handle so the lens stays clear.
+- Hands sit left and right of it at the same height and leave its key feature visible. When they cover it, move them: the pencil is held low so the tip stays clear.
 - Two or three tones: `main`, `deep` and the suit white. `main` is the accent when the bot has one.
 
 ### Eyes

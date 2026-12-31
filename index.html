@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="Astronaut avatars for Orca bots.">
   <title>gh44 bots</title>
-  <link rel="icon" href="bots/leader/leader.svg">
+  <link rel="icon" href="bots/assistant/assistant.svg">
   <style>
     @font-face { font-family: Lilex; src: url("fonts/Lilex.woff2") format("woff2"); font-weight: 100 700; font-display: swap; }
     :root { --main: #D4B25E; --deep: #3A3220; --text: #FAF7F3; --soft: color-mix(in oklab, var(--main) 35%, var(--text)); }
@@ -66,18 +66,16 @@
     }
     @media (prefers-reduced-motion: reduce) { *, .figure { animation: none; transition: none; } }
 
-    :root:has([value="leader"]:checked) { --main: #D4B25E; --deep: #3A3220; }
-    :root:has([value="leader"]:checked) [data-bot="leader"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
-    :root:has([value="reviewer"]:checked) { --main: #75ADDB; --deep: #1F3242; }
-    :root:has([value="reviewer"]:checked) [data-bot="reviewer"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
+    :root:has([value="assistant"]:checked) { --main: #5CB8A2; --deep: #1B3A38; }
+    :root:has([value="assistant"]:checked) [data-bot="assistant"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
+    :root:has([value="software-engineer"]:checked) { --main: #75ADDB; --deep: #1F3242; }
+    :root:has([value="software-engineer"]:checked) [data-bot="software-engineer"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
+    :root:has([value="designer"]:checked) { --main: #F08BA2; --deep: #452736; }
+    :root:has([value="designer"]:checked) [data-bot="designer"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
+    :root:has([value="qa-engineer"]:checked) { --main: #9EBF7A; --deep: #2B3823; }
+    :root:has([value="qa-engineer"]:checked) [data-bot="qa-engineer"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
     :root:has([value="firefighter"]:checked) { --main: #FD5D62; --deep: #45202A; }
     :root:has([value="firefighter"]:checked) [data-bot="firefighter"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
-    :root:has([value="researcher"]:checked) { --main: #C1A0F4; --deep: #33294A; }
-    :root:has([value="researcher"]:checked) [data-bot="researcher"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
-    :root:has([value="builder"]:checked) { --main: #C59172; --deep: #3B2B24; }
-    :root:has([value="builder"]:checked) [data-bot="builder"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
-    :root:has([value="tester"]:checked) { --main: #9EBF7A; --deep: #2B3823; }
-    :root:has([value="tester"]:checked) [data-bot="tester"] { opacity: 1; visibility: visible; z-index: 1; transition-delay: 0s; }
   </style>
 </head>
 <body>
@@ -86,62 +84,65 @@
     <h1>gh44 bots</h1>
   </header>
   <main class="stage">
-    <article class="bot" data-bot="leader">
-      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="leader, holding a clipboard"><rect x="243" y="18" width="26" height="62" rx="13" transform="rotate(-60 256 216)" fill="#D4B25E"/>
-  <rect x="243" y="18" width="26" height="62" rx="13" transform="rotate(-36 256 216)" fill="#D4B25E"/>
-  <rect x="243" y="18" width="26" height="62" rx="13" transform="rotate(-12 256 216)" fill="#D4B25E"/>
-  <rect x="243" y="18" width="26" height="62" rx="13" transform="rotate(12 256 216)" fill="#D4B25E"/>
-  <rect x="243" y="18" width="26" height="62" rx="13" transform="rotate(36 256 216)" fill="#D4B25E"/>
-  <rect x="243" y="18" width="26" height="62" rx="13" transform="rotate(60 256 216)" fill="#D4B25E"/>
+    <article class="bot" data-bot="assistant">
+      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="assistant, holding a calendar"><path d="M100 196C92 22 420 22 412 196" fill="none" stroke="#5CB8A2" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
   <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
   <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
   <rect x="262" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="188" y="456" width="64" height="34" rx="16" fill="#D4B25E"/>
-  <rect x="260" y="456" width="64" height="34" rx="16" fill="#D4B25E"/>
+  <rect x="188" y="456" width="64" height="34" rx="16" fill="#5CB8A2"/>
+  <rect x="260" y="456" width="64" height="34" rx="16" fill="#5CB8A2"/>
   <rect x="178" y="320" width="156" height="126" rx="44" fill="#FAF7F3"/>
-  <rect x="192" y="330" width="128" height="22" rx="11" fill="#D4B25E"/>
-  <rect x="84" y="176" width="40" height="84" rx="18" fill="#D4B25E"/>
-  <rect x="388" y="176" width="40" height="84" rx="18" fill="#D4B25E"/>
+  <rect x="192" y="330" width="128" height="22" rx="11" fill="#5CB8A2"/>
+  <rect x="84" y="176" width="40" height="84" rx="18" fill="#5CB8A2"/>
+  <rect x="388" y="176" width="40" height="84" rx="18" fill="#5CB8A2"/>
   <rect x="104" y="92" width="304" height="250" rx="118" fill="#FAF7F3"/>
   <circle cx="222" cy="114" r="5" fill="#D9CDC0"/>
   <circle cx="256" cy="112" r="5" fill="#D9CDC0"/>
   <circle cx="290" cy="114" r="5" fill="#D9CDC0"/>
   <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
   <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
-  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="eyes"><rect x="200" y="186" width="26" height="60" rx="13" fill="#FAF7F3"/>
-  <rect x="286" y="186" width="26" height="60" rx="13" fill="#FAF7F3"/></g><path d="M184 370Q128 400 190 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M184 370Q128 400 190 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 322 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 322 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="202" y="356" width="108" height="122" rx="16" fill="#3A3220" stroke="#3A3220" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="214" y="374" width="84" height="92" rx="8" fill="#3A3220" stroke="#3A3220" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="232" y="346" width="48" height="24" rx="8" fill="#3A3220" stroke="#3A3220" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M226 396L233 403L244 390M226 424L233 431L244 418" fill="none" stroke="#3A3220" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 397H284M256 425H284M230 450H272" fill="none" stroke="#3A3220" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="202" y="356" width="108" height="122" rx="16" fill="#D4B25E"/>
-  <rect x="214" y="374" width="84" height="92" rx="8" fill="#FAF7F3"/>
-  <rect x="232" y="346" width="48" height="24" rx="8" fill="#3A3220"/>
-  <path d="M226 396L233 403L244 390M226 424L233 431L244 418" fill="none" stroke="#D4B25E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 397H284M256 425H284M230 450H272" fill="none" stroke="#3A3220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="194" cy="426" r="27" fill="#D4B25E" stroke="#3A3220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="318" cy="426" r="27" fill="#D4B25E" stroke="#3A3220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M106 250Q112 320 184 321" fill="none" stroke="#5CB8A2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="178" y="307" width="54" height="28" rx="14" fill="#5CB8A2"/><g class="eyes"><path d="M180 230Q208 178 236 230M276 230Q304 178 332 230" fill="none" stroke="#FAF7F3" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M184 370Q128 400 174 426" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184 370Q128 400 174 426" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 338 426" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 338 426" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="188" y="356" width="136" height="110" rx="18" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="200" y="390" width="112" height="64" rx="8" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 350V370M286 350V370" fill="none" stroke="#1B3A38" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="216" y="398" width="20" height="20" rx="5" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="246" y="398" width="20" height="20" rx="5" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="276" y="398" width="20" height="20" rx="5" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="216" y="426" width="20" height="20" rx="5" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="246" y="426" width="20" height="20" rx="5" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="276" y="426" width="20" height="20" rx="5" fill="#1B3A38" stroke="#1B3A38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="188" y="356" width="136" height="110" rx="18" fill="#5CB8A2"/>
+  <rect x="200" y="390" width="112" height="64" rx="8" fill="#FAF7F3"/>
+  <path d="M226 350V370M286 350V370" fill="none" stroke="#FAF7F3" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="216" y="398" width="20" height="20" rx="5" fill="#5CB8A2"/>
+  <rect x="246" y="398" width="20" height="20" rx="5" fill="#5CB8A2"/>
+  <rect x="276" y="398" width="20" height="20" rx="5" fill="#5CB8A2"/>
+  <rect x="216" y="426" width="20" height="20" rx="5" fill="#5CB8A2"/>
+  <rect x="246" y="426" width="20" height="20" rx="5" fill="#5CB8A2"/>
+  <rect x="276" y="426" width="20" height="20" rx="5" fill="#1B3A38"/>
+  <circle cx="178" cy="424" r="27" fill="#5CB8A2" stroke="#1B3A38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="334" cy="424" r="27" fill="#5CB8A2" stroke="#1B3A38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div class="about">
-        <h2>leader</h2>
-        <p class="job">Hands out the work.</p>
+        <h2>assistant</h2>
+        <p class="job">Prepares the day.</p>
         <dl>
-          <div><dt>object</dt><dd>clipboard</dd></div>
-          <div><dt>headgear</dt><dd>rays</dd></div>
-          <div><dt>eyes</dt><dd>steady</dd></div>
-          <div><dt>color</dt><dd>ochre</dd></div>
+          <div><dt>object</dt><dd>calendar</dd></div>
+          <div><dt>headgear</dt><dd>headset</dd></div>
+          <div><dt>eyes</dt><dd>smile</dd></div>
+          <div><dt>color</dt><dd>seafoam</dd></div>
         </dl>
-        <p class="files">Download <a href="bots/leader/leader.png" download>PNG</a> <a href="bots/leader/leader.svg" download>SVG</a></p>
+        <p class="files">Download <a href="bots/assistant/assistant.png" download>PNG</a> <a href="bots/assistant/assistant.svg" download>SVG</a></p>
       </div>
     </article>
-    <article class="bot" data-bot="reviewer">
-      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="reviewer, holding a magnifier"><path d="M28 270A228 58 0 0 1 484 270" transform="rotate(-10 256 262)" fill="none" stroke="#75ADDB" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
+    <article class="bot" data-bot="software-engineer">
+      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="software-engineer, holding a laptop"><rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
   <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
   <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
@@ -159,29 +160,140 @@
   <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
   <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
   <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M28 270A228 58 0 0 0 484 270" transform="rotate(-10 256 262)" fill="none" stroke="#75ADDB" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><g class="eyes"><circle cx="208" cy="216" r="30" fill="none" stroke="#FAF7F3" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="280" y="207" width="56" height="18" rx="9" fill="#FAF7F3"/></g><path d="M184 370Q128 400 215 466" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M184 370Q128 400 215 466" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 297 466" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 297 466" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="243" y="420" width="26" height="70" rx="12" fill="#1F3242" stroke="#1F3242" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="256" cy="388" r="45" fill="#1F3242" stroke="#1F3242" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M232 386A24 24 0 0 1 254 363" fill="none" stroke="#1F3242" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="243" y="420" width="26" height="70" rx="12" fill="#FAF7F3"/>
-  <circle cx="256" cy="388" r="45" fill="#1F3242" stroke="#75ADDB" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M232 386A24 24 0 0 1 254 363" fill="none" stroke="#FAF7F3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="219" cy="464" r="27" fill="#75ADDB" stroke="#1F3242" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="293" cy="464" r="27" fill="#75ADDB" stroke="#1F3242" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <rect x="236" y="28" width="40" height="24" rx="12" fill="#75ADDB"/>
+  <path d="M112 140C112 72 176 38 256 38C336 38 400 72 400 140Z" fill="#75ADDB"/>
+  <path d="M206 46Q166 74 160 122M306 46Q346 74 352 122" fill="none" stroke="#1F3242" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 128A50 46 0 0 1 306 128Z" fill="#FAF7F3"/>
+  <path d="M206 128A50 46 0 0 1 306 128" fill="none" stroke="#1F3242" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="104" y="124" width="304" height="26" rx="13" fill="#75ADDB"/><g class="eyes"><path d="M236 212Q256 200 276 212M158 208L146 202M354 208L366 202" fill="none" stroke="#FAF7F3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="158" y="182" width="78" height="72" rx="26" fill="none" stroke="#FAF7F3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="276" y="182" width="78" height="72" rx="26" fill="none" stroke="#FAF7F3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="188" y="201" width="18" height="34" rx="9" fill="#FAF7F3"/>
+  <rect x="306" y="201" width="18" height="34" rx="9" fill="#FAF7F3"/></g><path d="M184 370Q128 400 174 448" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184 370Q128 400 174 448" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 338 448" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 338 448" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="186" y="350" width="140" height="100" rx="14" fill="#1F3242" stroke="#1F3242" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="362" width="116" height="76" rx="6" fill="#1F3242" stroke="#1F3242" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 384L214 400L230 416M264 380L248 420M282 384L298 400L282 416" fill="none" stroke="#1F3242" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="452" width="160" height="24" rx="12" fill="#1F3242" stroke="#1F3242" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 451H306" fill="none" stroke="#1F3242" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="186" y="350" width="140" height="100" rx="14" fill="#75ADDB"/>
+  <rect x="198" y="362" width="116" height="76" rx="6" fill="#1F3242"/>
+  <path d="M230 384L214 400L230 416M264 380L248 420M282 384L298 400L282 416" fill="none" stroke="#FAF7F3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="452" width="160" height="24" rx="12" fill="#75ADDB"/>
+  <path d="M206 451H306" fill="none" stroke="#1F3242" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="178" cy="446" r="27" fill="#75ADDB" stroke="#1F3242" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="334" cy="446" r="27" fill="#75ADDB" stroke="#1F3242" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div class="about">
-        <h2>reviewer</h2>
-        <p class="job">Reviews pull requests.</p>
+        <h2>software-engineer</h2>
+        <p class="job">Reviews and debugs code.</p>
         <dl>
-          <div><dt>object</dt><dd>magnifier</dd></div>
-          <div><dt>headgear</dt><dd>ring</dd></div>
-          <div><dt>eyes</dt><dd>squint</dd></div>
+          <div><dt>object</dt><dd>laptop</dd></div>
+          <div><dt>headgear</dt><dd>backwards cap</dd></div>
+          <div><dt>eyes</dt><dd>glasses</dd></div>
           <div><dt>color</dt><dd>sky</dd></div>
         </dl>
-        <p class="files">Download <a href="bots/reviewer/reviewer.png" download>PNG</a> <a href="bots/reviewer/reviewer.svg" download>SVG</a></p>
+        <p class="files">Download <a href="bots/software-engineer/software-engineer.png" download>PNG</a> <a href="bots/software-engineer/software-engineer.svg" download>SVG</a></p>
+      </div>
+    </article>
+    <article class="bot" data-bot="designer">
+      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="designer, holding a pencil"><rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
+  <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
+  <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
+  <rect x="262" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
+  <rect x="188" y="456" width="64" height="34" rx="16" fill="#F08BA2"/>
+  <rect x="260" y="456" width="64" height="34" rx="16" fill="#F08BA2"/>
+  <rect x="178" y="320" width="156" height="126" rx="44" fill="#FAF7F3"/>
+  <rect x="192" y="330" width="128" height="22" rx="11" fill="#F08BA2"/>
+  <rect x="84" y="176" width="40" height="84" rx="18" fill="#F08BA2"/>
+  <rect x="388" y="176" width="40" height="84" rx="18" fill="#F08BA2"/>
+  <rect x="104" y="92" width="304" height="250" rx="118" fill="#FAF7F3"/>
+  <circle cx="222" cy="114" r="5" fill="#D9CDC0"/>
+  <circle cx="256" cy="112" r="5" fill="#D9CDC0"/>
+  <circle cx="290" cy="114" r="5" fill="#D9CDC0"/>
+  <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
+  <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
+  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M268 44L276 22" fill="none" stroke="#F08BA2" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M122 132C84 84 160 34 262 34C368 34 446 78 414 122C402 140 376 136 348 130C290 120 206 122 150 140C138 144 128 142 122 132Z" fill="#F08BA2"/><g class="eyes"><circle cx="226" cy="196" r="21" fill="#FAF7F3"/>
+  <circle cx="314" cy="196" r="21" fill="#FAF7F3"/></g><path d="M184 370Q128 400 200 448" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184 370Q128 400 200 448" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 312 448" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 312 448" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 404L256 346L286 404Z" fill="#452736" stroke="#452736" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M245 367L256 346L267 367Z" fill="#452736" stroke="#452736" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 402L241 392L256 402L271 392L286 402V478Q286 488 276 488H236Q226 488 226 478Z" fill="#452736" stroke="#452736" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 414V456M266 414V456" fill="none" stroke="#452736" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="226" y="466" width="60" height="10" rx="0" fill="#452736" stroke="#452736" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 404L256 346L286 404Z" fill="#FAF7F3"/>
+  <path d="M245 367L256 346L267 367Z" fill="#452736"/>
+  <path d="M226 402L241 392L256 402L271 392L286 402V478Q286 488 276 488H236Q226 488 226 478Z" fill="#F08BA2"/>
+  <path d="M246 414V456M266 414V456" fill="none" stroke="#452736" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="226" y="466" width="60" height="10" rx="0" fill="#FAF7F3"/>
+  <circle cx="204" cy="446" r="27" fill="#F08BA2" stroke="#452736" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="308" cy="446" r="27" fill="#F08BA2" stroke="#452736" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="about">
+        <h2>designer</h2>
+        <p class="job">Designs the interface.</p>
+        <dl>
+          <div><dt>object</dt><dd>pencil</dd></div>
+          <div><dt>headgear</dt><dd>beret</dd></div>
+          <div><dt>eyes</dt><dd>looking up</dd></div>
+          <div><dt>color</dt><dd>rose</dd></div>
+        </dl>
+        <p class="files">Download <a href="bots/designer/designer.png" download>PNG</a> <a href="bots/designer/designer.svg" download>SVG</a></p>
+      </div>
+    </article>
+    <article class="bot" data-bot="qa-engineer">
+      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="qa-engineer, holding a flask"><path d="M190 120L166 62M322 120L346 62" fill="none" stroke="#FAF7F3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="163" cy="56" r="20" fill="#9EBF7A"/>
+  <circle cx="349" cy="56" r="20" fill="#9EBF7A"/>
+  <rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
+  <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
+  <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
+  <rect x="262" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
+  <rect x="188" y="456" width="64" height="34" rx="16" fill="#9EBF7A"/>
+  <rect x="260" y="456" width="64" height="34" rx="16" fill="#9EBF7A"/>
+  <rect x="178" y="320" width="156" height="126" rx="44" fill="#FAF7F3"/>
+  <rect x="192" y="330" width="128" height="22" rx="11" fill="#9EBF7A"/>
+  <rect x="84" y="176" width="40" height="84" rx="18" fill="#9EBF7A"/>
+  <rect x="388" y="176" width="40" height="84" rx="18" fill="#9EBF7A"/>
+  <rect x="104" y="92" width="304" height="250" rx="118" fill="#FAF7F3"/>
+  <circle cx="222" cy="114" r="5" fill="#D9CDC0"/>
+  <circle cx="256" cy="112" r="5" fill="#D9CDC0"/>
+  <circle cx="290" cy="114" r="5" fill="#D9CDC0"/>
+  <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
+  <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
+  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="eyes"><rect x="200" y="186" width="26" height="60" rx="13" fill="#FAF7F3"/>
+  <path d="M278 228L304 200L330 228" fill="none" stroke="#FAF7F3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M184 370Q128 400 192 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184 370Q128 400 192 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 320 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M328 370Q384 400 320 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 358H276V398L310 454Q318 478 294 478H218Q194 478 202 454L236 398Z" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 430H286L300 455Q305 468 291 468H221Q207 468 212 455Z" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="226" y="348" width="60" height="18" rx="9" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="246" cy="412" r="6" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="264" cy="398" r="5" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 358H276V398L310 454Q318 478 294 478H218Q194 478 202 454L236 398Z" fill="#FAF7F3"/>
+  <path d="M226 430H286L300 455Q305 468 291 468H221Q207 468 212 455Z" fill="#9EBF7A"/>
+  <rect x="226" y="348" width="60" height="18" rx="9" fill="#9EBF7A"/>
+  <circle cx="246" cy="412" r="6" fill="#9EBF7A"/>
+  <circle cx="264" cy="398" r="5" fill="#9EBF7A"/>
+  <circle cx="196" cy="426" r="27" fill="#9EBF7A" stroke="#2B3823" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="316" cy="426" r="27" fill="#9EBF7A" stroke="#2B3823" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="about">
+        <h2>qa-engineer</h2>
+        <p class="job">Tests the result.</p>
+        <dl>
+          <div><dt>object</dt><dd>flask</dd></div>
+          <div><dt>headgear</dt><dd>antennae</dd></div>
+          <div><dt>eyes</dt><dd>wink</dd></div>
+          <div><dt>color</dt><dd>sage</dd></div>
+        </dl>
+        <p class="files">Download <a href="bots/qa-engineer/qa-engineer.png" download>PNG</a> <a href="bots/qa-engineer/qa-engineer.svg" download>SVG</a></p>
       </div>
     </article>
     <article class="bot" data-bot="firefighter">
@@ -236,184 +348,34 @@
         <p class="files">Download <a href="bots/firefighter/firefighter.png" download>PNG</a> <a href="bots/firefighter/firefighter.svg" download>SVG</a></p>
       </div>
     </article>
-    <article class="bot" data-bot="researcher">
-      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="researcher, holding a book"><path d="M286 110L312 54" fill="none" stroke="#FAF7F3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="318" cy="44" r="27" fill="#C1A0F4"/>
-  <rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
-  <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
-  <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="262" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="188" y="456" width="64" height="34" rx="16" fill="#C1A0F4"/>
-  <rect x="260" y="456" width="64" height="34" rx="16" fill="#C1A0F4"/>
-  <rect x="178" y="320" width="156" height="126" rx="44" fill="#FAF7F3"/>
-  <rect x="192" y="330" width="128" height="22" rx="11" fill="#C1A0F4"/>
-  <rect x="84" y="176" width="40" height="84" rx="18" fill="#C1A0F4"/>
-  <rect x="388" y="176" width="40" height="84" rx="18" fill="#C1A0F4"/>
-  <rect x="104" y="92" width="304" height="250" rx="118" fill="#FAF7F3"/>
-  <circle cx="222" cy="114" r="5" fill="#D9CDC0"/>
-  <circle cx="256" cy="112" r="5" fill="#D9CDC0"/>
-  <circle cx="290" cy="114" r="5" fill="#D9CDC0"/>
-  <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
-  <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
-  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="eyes"><circle cx="226" cy="196" r="21" fill="#FAF7F3"/>
-  <circle cx="314" cy="196" r="21" fill="#FAF7F3"/></g><path d="M184 370Q128 400 174 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M184 370Q128 400 174 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 338 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 338 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 382C234 366 208 362 180 366V464C208 460 234 464 256 480C278 464 304 460 332 464V366C304 362 278 366 256 382Z" fill="#33294A" stroke="#33294A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 390C236 376 214 372 190 374V452C214 450 238 454 256 468C274 454 298 450 322 452V374C298 372 276 376 256 390Z" fill="#33294A" stroke="#33294A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 394V462" fill="none" stroke="#33294A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M206 394Q224 394 238 402M206 418Q224 418 238 426M306 394Q288 394 274 402M306 418Q288 418 274 426" fill="none" stroke="#33294A" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 382C234 366 208 362 180 366V464C208 460 234 464 256 480C278 464 304 460 332 464V366C304 362 278 366 256 382Z" fill="#C1A0F4"/>
-  <path d="M256 390C236 376 214 372 190 374V452C214 450 238 454 256 468C274 454 298 450 322 452V374C298 372 276 376 256 390Z" fill="#FAF7F3"/>
-  <path d="M256 394V462" fill="none" stroke="#33294A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M206 394Q224 394 238 402M206 418Q224 418 238 426M306 394Q288 394 274 402M306 418Q288 418 274 426" fill="none" stroke="#C1A0F4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="178" cy="426" r="27" fill="#C1A0F4" stroke="#33294A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="334" cy="426" r="27" fill="#C1A0F4" stroke="#33294A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div class="about">
-        <h2>researcher</h2>
-        <p class="job">Finds answers.</p>
-        <dl>
-          <div><dt>object</dt><dd>book</dd></div>
-          <div><dt>headgear</dt><dd>antenna</dd></div>
-          <div><dt>eyes</dt><dd>looking up</dd></div>
-          <div><dt>color</dt><dd>lavender</dd></div>
-        </dl>
-        <p class="files">Download <a href="bots/researcher/researcher.png" download>PNG</a> <a href="bots/researcher/researcher.svg" download>SVG</a></p>
-      </div>
-    </article>
-    <article class="bot" data-bot="builder">
-      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="builder, holding a hammer"><rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
-  <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
-  <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="262" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="188" y="456" width="64" height="34" rx="16" fill="#C59172"/>
-  <rect x="260" y="456" width="64" height="34" rx="16" fill="#C59172"/>
-  <rect x="178" y="320" width="156" height="126" rx="44" fill="#FAF7F3"/>
-  <rect x="192" y="330" width="128" height="22" rx="11" fill="#C59172"/>
-  <rect x="84" y="176" width="40" height="84" rx="18" fill="#C59172"/>
-  <rect x="388" y="176" width="40" height="84" rx="18" fill="#C59172"/>
-  <rect x="104" y="92" width="304" height="250" rx="118" fill="#FAF7F3"/>
-  <circle cx="222" cy="114" r="5" fill="#D9CDC0"/>
-  <circle cx="256" cy="112" r="5" fill="#D9CDC0"/>
-  <circle cx="290" cy="114" r="5" fill="#D9CDC0"/>
-  <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
-  <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
-  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M126 144C134 82 190 58 256 58C322 58 378 82 386 144Z" fill="#C59172"/>
-  <rect x="104" y="130" width="304" height="30" rx="15" fill="#C59172"/>
-  <rect x="238" y="46" width="36" height="70" rx="14" fill="#C59172"/><g class="eyes"><rect x="190" y="204" width="44" height="44" rx="5" fill="#FAF7F3"/>
-  <rect x="278" y="204" width="44" height="44" rx="5" fill="#FAF7F3"/></g><path d="M184 370Q128 400 190 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M184 370Q128 400 190 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 322 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 322 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="245" y="376" width="22" height="112" rx="10" fill="#3B2B24" stroke="#3B2B24" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="198" y="354" width="116" height="48" rx="12" fill="#3B2B24" stroke="#3B2B24" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="198" y="354" width="26" height="48" rx="10" fill="#3B2B24" stroke="#3B2B24" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="203" y="359" width="20" height="38" rx="7" fill="#3B2B24" stroke="#3B2B24" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="245" y="376" width="22" height="112" rx="10" fill="#FAF7F3"/>
-  <rect x="198" y="354" width="116" height="48" rx="12" fill="#C59172"/>
-  <rect x="198" y="354" width="26" height="48" rx="10" fill="#3B2B24"/>
-  <rect x="203" y="359" width="20" height="38" rx="7" fill="#C59172"/>
-  <circle cx="194" cy="426" r="27" fill="#C59172" stroke="#3B2B24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="318" cy="426" r="27" fill="#C59172" stroke="#3B2B24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div class="about">
-        <h2>builder</h2>
-        <p class="job">Writes the code.</p>
-        <dl>
-          <div><dt>object</dt><dd>hammer</dd></div>
-          <div><dt>headgear</dt><dd>hard hat</dd></div>
-          <div><dt>eyes</dt><dd>square</dd></div>
-          <div><dt>color</dt><dd>clay</dd></div>
-        </dl>
-        <p class="files">Download <a href="bots/builder/builder.png" download>PNG</a> <a href="bots/builder/builder.svg" download>SVG</a></p>
-      </div>
-    </article>
-    <article class="bot" data-bot="tester">
-      <svg class="figure" viewBox="0 0 512 512" role="img" aria-label="tester, holding a flask"><path d="M190 120L166 62M322 120L346 62" fill="none" stroke="#FAF7F3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="163" cy="56" r="20" fill="#9EBF7A"/>
-  <circle cx="349" cy="56" r="20" fill="#9EBF7A"/>
-  <rect x="146" y="330" width="220" height="112" rx="32" fill="#D9CDC0"/>
-  <rect x="146" y="372" width="220" height="10" rx="0" fill="#BFB1A2"/>
-  <path d="M222 420V456M290 420V456" fill="none" stroke="#FAF7F3" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="194" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="262" y="446" width="56" height="10" rx="0" fill="#D9CDC0"/>
-  <rect x="188" y="456" width="64" height="34" rx="16" fill="#9EBF7A"/>
-  <rect x="260" y="456" width="64" height="34" rx="16" fill="#9EBF7A"/>
-  <rect x="178" y="320" width="156" height="126" rx="44" fill="#FAF7F3"/>
-  <rect x="192" y="330" width="128" height="22" rx="11" fill="#9EBF7A"/>
-  <rect x="84" y="176" width="40" height="84" rx="18" fill="#9EBF7A"/>
-  <rect x="388" y="176" width="40" height="84" rx="18" fill="#9EBF7A"/>
-  <rect x="104" y="92" width="304" height="250" rx="118" fill="#FAF7F3"/>
-  <circle cx="222" cy="114" r="5" fill="#D9CDC0"/>
-  <circle cx="256" cy="112" r="5" fill="#D9CDC0"/>
-  <circle cx="290" cy="114" r="5" fill="#D9CDC0"/>
-  <rect x="134" y="134" width="244" height="168" rx="78" fill="#D9CDC0"/>
-  <rect x="140" y="140" width="232" height="156" rx="72" fill="#17181C"/>
-  <path d="M326 160Q350 170 356 196" fill="none" stroke="#4A4D55" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><g class="eyes"><rect x="200" y="186" width="26" height="60" rx="13" fill="#FAF7F3"/>
-  <path d="M278 228L304 200L330 228" fill="none" stroke="#FAF7F3" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M184 370Q128 400 192 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M184 370Q128 400 192 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 320 428" fill="none" stroke="#D9CDC0" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M328 370Q384 400 320 428" fill="none" stroke="#FAF7F3" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M236 358H276V398L310 454Q318 478 294 478H218Q194 478 202 454L236 398Z" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M226 430H286L300 455Q305 468 291 468H221Q207 468 212 455Z" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="226" y="348" width="60" height="18" rx="9" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="246" cy="412" r="6" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="264" cy="398" r="5" fill="#2B3823" stroke="#2B3823" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M236 358H276V398L310 454Q318 478 294 478H218Q194 478 202 454L236 398Z" fill="#FAF7F3"/>
-  <path d="M226 430H286L300 455Q305 468 291 468H221Q207 468 212 455Z" fill="#9EBF7A"/>
-  <rect x="226" y="348" width="60" height="18" rx="9" fill="#9EBF7A"/>
-  <circle cx="246" cy="412" r="6" fill="#9EBF7A"/>
-  <circle cx="264" cy="398" r="5" fill="#9EBF7A"/>
-  <circle cx="196" cy="426" r="27" fill="#9EBF7A" stroke="#2B3823" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="316" cy="426" r="27" fill="#9EBF7A" stroke="#2B3823" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div class="about">
-        <h2>tester</h2>
-        <p class="job">Tests the result.</p>
-        <dl>
-          <div><dt>object</dt><dd>flask</dd></div>
-          <div><dt>headgear</dt><dd>antennae</dd></div>
-          <div><dt>eyes</dt><dd>wink</dd></div>
-          <div><dt>color</dt><dd>sage</dd></div>
-        </dl>
-        <p class="files">Download <a href="bots/tester/tester.png" download>PNG</a> <a href="bots/tester/tester.svg" download>SVG</a></p>
-      </div>
-    </article>
   </main>
   <form>
     <fieldset>
       <legend>Choose a bot</legend>
       <label class="choice">
-        <input type="radio" name="bot" value="leader" checked>
-        <img src="bots/leader/leader.svg" width="72" height="72" alt="">
-        <span>leader</span>
+        <input type="radio" name="bot" value="assistant" checked>
+        <img src="bots/assistant/assistant.svg" width="72" height="72" alt="">
+        <span>assistant</span>
       </label>
       <label class="choice">
-        <input type="radio" name="bot" value="reviewer">
-        <img src="bots/reviewer/reviewer.svg" width="72" height="72" alt="">
-        <span>reviewer</span>
+        <input type="radio" name="bot" value="software-engineer">
+        <img src="bots/software-engineer/software-engineer.svg" width="72" height="72" alt="">
+        <span>software-engineer</span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="bot" value="designer">
+        <img src="bots/designer/designer.svg" width="72" height="72" alt="">
+        <span>designer</span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="bot" value="qa-engineer">
+        <img src="bots/qa-engineer/qa-engineer.svg" width="72" height="72" alt="">
+        <span>qa-engineer</span>
       </label>
       <label class="choice">
         <input type="radio" name="bot" value="firefighter">
         <img src="bots/firefighter/firefighter.svg" width="72" height="72" alt="">
         <span>firefighter</span>
-      </label>
-      <label class="choice">
-        <input type="radio" name="bot" value="researcher">
-        <img src="bots/researcher/researcher.svg" width="72" height="72" alt="">
-        <span>researcher</span>
-      </label>
-      <label class="choice">
-        <input type="radio" name="bot" value="builder">
-        <img src="bots/builder/builder.svg" width="72" height="72" alt="">
-        <span>builder</span>
-      </label>
-      <label class="choice">
-        <input type="radio" name="bot" value="tester">
-        <img src="bots/tester/tester.svg" width="72" height="72" alt="">
-        <span>tester</span>
       </label>
     </fieldset>
   </form>
@@ -421,7 +383,7 @@
     const root = document.documentElement
     const choices = [...document.querySelectorAll('[name="bot"]')]
 
-    // #tester opens the page on tester.
+    // #designer opens the page on designer.
     const openFromHash = () => {
       const choice = choices.find(({ value }) => value === location.hash.slice(1))
       if (choice) choice.checked = true
