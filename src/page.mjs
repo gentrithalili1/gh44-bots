@@ -131,7 +131,7 @@ ${bots.map(drawBotStyle).join('')}
     const root = document.documentElement
     const choices = [...document.querySelectorAll('[name="bot"]')]
 
-    // #tester opens the page on tester.
+    // #designer opens the page on designer.
     const openFromHash = () => {
       const choice = choices.find(({ value }) => value === location.hash.slice(1))
       if (choice) choice.checked = true

@@ -2,10 +2,9 @@
 // from palette.mjs or parts.mjs.
 // Optional `accent`: a second color for the headgear and the object.
 export const BOTS = [
-  { name: 'leader', job: 'Hands out the work', color: 'ochre', eyes: 'steady', headgear: 'rays', object: 'clipboard' },
-  { name: 'reviewer', job: 'Reviews pull requests', color: 'sky', eyes: 'squint', headgear: 'ring', object: 'magnifier' },
+  { name: 'assistant', job: 'Prepares the day', color: 'seafoam', eyes: 'smile', headgear: 'headset', object: 'calendar' },
+  { name: 'software-engineer', job: 'Reviews and debugs code', color: 'sky', eyes: 'glasses', headgear: 'backwardsCap', object: 'laptop' },
+  { name: 'designer', job: 'Designs the interface', color: 'rose', eyes: 'lookingUp', headgear: 'beret', object: 'pencil' },
+  { name: 'qa-engineer', job: 'Tests the result', color: 'sage', eyes: 'wink', headgear: 'antennae', object: 'flask' },
   { name: 'firefighter', job: 'Watches production alerts', color: 'red', eyes: 'alert', headgear: 'flame', object: 'extinguisher' },
-  { name: 'researcher', job: 'Finds answers', color: 'lavender', eyes: 'lookingUp', headgear: 'antenna', object: 'book' },
-  { name: 'builder', job: 'Writes the code', color: 'clay', eyes: 'square', headgear: 'hardHat', object: 'hammer' },
-  { name: 'tester', job: 'Tests the result', color: 'sage', eyes: 'wink', headgear: 'antennae', object: 'flask' },
 ]
