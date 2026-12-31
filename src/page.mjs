@@ -52,8 +52,8 @@ export const toPage = (bots) => `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Astronaut avatars for Orca bots: one suit, every job.">
-  <title>gh44 bots: one suit, every job</title>
+  <meta name="description" content="Astronaut avatars for Orca bots.">
+  <title>gh44 bots</title>
   <link rel="icon" href="bots/${bots[0].name}/${bots[0].name}.svg">
   <style>
     @font-face { font-family: Lilex; src: url("fonts/Lilex.woff2") format("woff2"); font-weight: 100 700; font-display: swap; }
@@ -67,9 +67,8 @@ export const toPage = (bots) => `<!doctype html>
       transition: background-color .6s cubic-bezier(.16, 1, .3, 1);
     }
     .sky { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--text); pointer-events: none; }
-    header { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; }
+    header { position: relative; }
     h1 { font-size: 1.125rem; font-weight: 700; }
-    header p { color: var(--soft); }
 
     .stage { position: relative; display: grid; align-items: center; }
     .bot {
@@ -120,7 +119,6 @@ ${bots.map(drawBotStyle).join('')}
   <svg class="sky" viewBox="0 0 ${SKY.width} ${SKY.height}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${drawStars()}</svg>
   <header>
     <h1>gh44 bots</h1>
-    <p>one suit, every job</p>
   </header>
   <main class="stage">${bots.map((bot) => drawBot(bot, drawFigure(bot))).join('')}
   </main>

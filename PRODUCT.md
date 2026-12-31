@@ -18,7 +18,7 @@ Avatars for Orca bots. Each one shows who the bot is and what it does. Success: 
 
 - Output is one SVG and one 512px PNG per bot, square with a full background. The app that shows the avatar crops the corners.
 - Avatars are uploaded to Orca by hand.
-- Live in Orca: lead, reviewer (the `gh44: code-reviewer` bot) and firefighter. Researcher, builder and tester are drawn for bots that do not exist yet.
+- Live in Orca: leader (the `gh44: lead` bot), reviewer (the `gh44: code-reviewer` bot) and firefighter. Researcher, builder and tester are drawn for bots that do not exist yet.
 - The build has no packages to install.
 
 ## Brand Commitments
